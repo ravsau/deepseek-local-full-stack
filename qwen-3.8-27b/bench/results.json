@@ -1,0 +1,45 @@
+{
+ "machine": "Apple M3 Max 128GB, macOS 26.3",
+ "date": "2026-08-14",
+ "model": "Qwen3.8-27B",
+ "decode_300tok_temp0": [
+  {
+   "engine": "Ollama (MTP)",
+   "total_s": 44.0,
+   "tokens": 300,
+   "tok_per_s": 7.0
+  },
+  {
+   "engine": "llama.cpp (plain)",
+   "total_s": 41.3,
+   "tokens": 300,
+   "tok_per_s": 7.4
+  },
+  {
+   "engine": "llama.cpp (MTP)",
+   "total_s": 17.2,
+   "tokens": 300,
+   "tok_per_s": 17.4
+  },
+  {
+   "engine": "MLX (no MTP)",
+   "total_s": 15.6,
+   "tokens": 300,
+   "tok_per_s": 19.2
+  }
+ ],
+ "prefill_12658tok": [
+  {
+   "engine": "llama.cpp (MTP)",
+   "prompt_tokens": 12658,
+   "prefill_s": 103.5,
+   "prefill_tok_per_s": 122.3
+  },
+  {
+   "engine": "MLX",
+   "prompt_tokens": 12658,
+   "prefill_s": 205.9,
+   "prefill_tok_per_s": 61.5
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "engine": "llama.cpp (MTP)",
+  "prompt_tokens": 12658,
+  "prefill_s": 103.5,
+  "prefill_tok_per_s": 122.3
+ },
+ {
+  "engine": "MLX",
+  "prompt_tokens": 12658,
+  "prefill_s": 205.9,
+  "prefill_tok_per_s": 61.5
+ }
+]
