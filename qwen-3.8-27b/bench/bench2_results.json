@@ -1,0 +1,16 @@
+[
+ {
+  "engine": "llama.cpp (MTP)",
+  "total_s": 17.2,
+  "tokens": 300,
+  "tok_per_s": 17.4,
+  "note": ""
+ },
+ {
+  "engine": "MLX (no MTP)",
+  "total_s": 15.6,
+  "tokens": 300,
+  "tok_per_s": 19.2,
+  "note": ""
+ }
+]
