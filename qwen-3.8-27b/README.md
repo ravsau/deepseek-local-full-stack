@@ -5,6 +5,7 @@ Not a coding session (yet) — this folder answers a narrower question first:
 when you try to point a coding agent at it.
 
 Full numbers and gotchas: **[RESULTS.md](RESULTS.md)**.
+The prompt that kicked it off, and the prompts fed to the models: **[PROMPT.md](PROMPT.md)**.
 
 ## The short version
 
