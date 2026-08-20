@@ -6,6 +6,7 @@ Full-stack apps built **entirely by local LLMs** on a 128GB Mac — no cloud mod
 |---------|-------|---------|-----------|
 | [`deepseek-v4-flash/`](deepseek-v4-flash/) | DeepSeek V4 Flash (dwarfstar) | Pi | [What Local AI Coding Actually Feels Like on a 128GB Mac](https://youtu.be/hVpOxnESKVs) |
 | [`qwen-3.6-27b/`](qwen-3.6-27b/) | Qwen 3.6 27B Q6 (llama.cpp) | Pi | [Can Qwen 3.6 27B Replace Claude Code? Full Uncut Session](https://youtu.be/6NhLP_YGZVw) |
+| [`qwen-3.8-27b/app/`](qwen-3.8-27b/app/) | Qwen 3.8 27B 4-bit (MLX via Ollama) | Pi | [Can Qwen 3.8 Replace Claude for Coding? Full Uncut Build](https://youtu.be/2Qd3AkbtSBg) |
 
 Same task, same rig, different model — the point is the honest, uncut run: where it fails, how it recovers, and how fast it really is. Each folder has its own README with the exact prompt and setup.
 

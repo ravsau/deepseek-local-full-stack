@@ -1,11 +1,22 @@
-# Qwen 3.8 27B — local engine bake-off
+# Qwen 3.8 27B — coding session + local engine bake-off
 
-Not a coding session (yet) — this folder answers a narrower question first:
-**which local engine actually runs Qwen 3.8 27B fastest on a 128GB Mac**, and what breaks
-when you try to point a coding agent at it.
+Two things live here:
+
+- **[`app/`](app/)** — the Thumbgen app Qwen 3.8 27B built in one uncut 26-minute session,
+  from the same canonical prompt as the Qwen 3.6 and DeepSeek V4 Flash runs.
+  Video: [Can Qwen 3.8 Replace Claude for Coding? Full Uncut Build](https://youtu.be/2Qd3AkbtSBg).
+- **the bake-off** — which local engine actually runs Qwen 3.8 27B fastest on a 128GB Mac,
+  and what breaks when you point a coding agent at it.
 
 Full numbers and gotchas: **[RESULTS.md](RESULTS.md)**.
 The prompt that kicked it off, and the prompts fed to the models: **[PROMPT.md](PROMPT.md)**.
+
+## The app the model built
+
+[`app/`](app/) is exactly what came out of the session — zero npm dependencies, Node's built-in
+HTTP server, and all model access shelled out to the local `codex` CLI. Run it with
+`cd app && node server.js` and open <http://localhost:4321>. Its own
+[README](app/README.md) has the architecture and the guarantees the model was asked to enforce.
 
 ## The short version
 

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>thumbGen — 9 ranked titles + thumbnails</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="head">
+      <div class="brand">
+        <span class="logo">▚</span>
+        <div>
+          <h1>thumb<span>Gen</span></h1>
+          <p class="tag">Type an idea → get <b>9 ranked titles</b> → a thumbnail per title.</p>
+        </div>
+      </div>
+      <div id="codex-banner" class="banner" hidden></div>
+      <p class="footline">
+        Runs entirely local: every title and thumbnail is made by the <code>codex</code> CLI
+        (<code>codex exec</code>). No hosted LLM or image API, no key in code.
+      </p>
+    </header>
+
+    <main class="panel controls">
+      <label for="idea" class="lbl">🎬 Your video idea</label>
+      <textarea id="idea" rows="3"></textarea>
+      <div id="examples" class="chips"></div>
+
+      <label class="toggle">
+        <input type="checkbox" id="useCodex" />
+        <span class="toggle-box" aria-hidden="true"></span>
+        <span class="toggle-txt">
+          <b>Generate real thumbnails with <code>codex</code></b>
+          <small>opt-in — this spends real Codex usage (≈30–60s each). Off = instant local placeholder.</small>
+        </span>
+      </label>
+
+      <div class="actions">
+        <button id="genBtn" class="btn primary">Generate 9 titles →</button>
+        <button id="genAllBtn" class="btn ghost" hidden>Make thumbnails for all 9</button>
+      </div>
+    </main>
+
+    <section id="status" class="toast" hidden></section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+    <div id="empty" class="empty">
+      <p class="big">Nothing yet.</p>
+      <p>Enter an idea, hit generate, and your 9 ranked titles + thumbnails will appear here.</p>
+    </div>
+  </div>
+
+  <footer class="foot">
+    thumbGen · one <code>codex exec</code> call per request · read-only for titles,
+    workspace-write for thumbnails · fallback to a local placeholder if a call fails.
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
